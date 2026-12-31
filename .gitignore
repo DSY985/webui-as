@@ -1,0 +1,21 @@
+# Local toolchains, dependency caches and generated outputs
+**/node_modules/
+**/oh_modules/
+**/.ohpm/
+**/.hvigor/
+**/build/
+**/target/
+**/__pycache__/
+**/.idea/
+.artifacts/
+artifacts/
+local.properties
+.env*
+*.p12
+*.pfx
+*.p7b
+*.cer
+*.pem
+*.key
+*.csr
+.DS_Store

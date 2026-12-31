@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Afisha"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Afisha"
+    },
+    {
+      "name": "app_name",
+      "value": "Afisha"
+    },
+    {
+      "name": "location_permission_reason",
+      "value": "Location is used only when you choose the current position for delivery."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "_comment": "Global default config - all sites inherit from this",
+  "siteName": "",
+  "siteRoot": "",
+  "homeLink": {},
+  "enableTranslation": true,
+  "enableMenu": false,
+  "enablePurify": true,
+  "enableGestures": true,
+  "enableNativeTouchScroll": false,
+  "webCacheMode": "default",
+  "browserTabs": {
+    "enabled": false,
+    "maximumTabs": 1,
+    "maximumLiveTabs": 1
+  },
+  "toolbar": {
+    "height": 50,
+    "titleLineHeight": 24,
+    "iconSize": 17,
+    "slotSize": 20,
+    "groupSpacing": 9,
+    "showRefresh": true,
+    "showHome": true,
+    "showTranslation": true,
+    "title": ""
+  },
+  "translation": {
+    "engine": "translation-sdk-v1",
+    "targetLanguage": "chinese_simplified",
+    "sourceLanguage": "ru",
+    "translationMode": "auto",
+    "preVocabularyMap": {},
+    "fixVocabularyMap": {},
+    "ignoreSelectors": [],
+    "iframeAllowOrigins": [],
+    "formValueTranslation": {
+      "mode": "auto",
+      "selectors": [],
+      "excludeSelectors": [],
+      "includeEditable": "auto",
+      "translateNumeric": false,
+      "pollInterval": 350
+    },
+    "ignoreClasses": ["no-translate", "price", "icon"],
+    "ignoreTags": ["script", "style", "input", "textarea", "select", "option"],
+    "enableImageScrollFix": false,
+    "controlledMode": false,
+    "viewportPadding": 700,
+    "maxTranslationNodes": 320,
+    "translateConcurrency": 12,
+    "autoTranslateDelayMs": 220,
+    "autoTranslateMinIntervalMs": 450,
+    "translateFetchTimeoutMs": 3500,
+    "backgroundTranslation": true,
+    "backgroundBatchSize": 80,
+    "backgroundIdleDelayMs": 700,
+    "maxTranslationTextLength": 180,
+    "translationProvider": "auto",
+    "translationProviders": ["edge", "google"],
+    "providerProbeTimeoutMs": 1200,
+    "providerCacheTtlMs": 86400000,
+    "cdnUrls": [
+      "https://cdnjs.cloudflare.com/ajax/libs/translate.js/3.16.0/translate.min.js",
+      "https://cdn.bootcdn.net/ajax/libs/translate.js/3.16.0/translate.min.js"
+    ]
+  },
+  "purify": {
+    "hideSelectors": [],
+    "hideTextKeywords": [],
+    "overlaySelectors": [],
+    "enableVerticalScrollTrapFix": false,
+    "urlNormalizationRules": [
+      ["/zh/zh", "/zh"],
+      ["/en/en", "/en"],
+      ["/ru/ru", "/ru"]
+    ]
+  },
+  "menu": []
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "Domain override for Amazing Shenzhen service pages linked from eyeshenzhen.com",
+  "siteName": "Amazing Shenzhen",
+  "siteRoot": "https://eyeshenzhen.com",
+  "homeLink": {
+    "en": "https://eyeshenzhen.com/"
+  },
+  "toolbar": {
+    "title": "Shenzhen"
+  }
+}

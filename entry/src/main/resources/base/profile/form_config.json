@@ -1,0 +1,22 @@
+{
+  "forms": [
+    {
+      "name": "ServiceEntry",
+      "displayName": "$string:EntryAbility_label",
+      "src": "./ets/serviceentry/pages/ServiceEntryCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "colorMode": "auto",
+      "isDynamic": false,
+      "isDefault": true,
+      "updateEnabled": false,
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2"
+      ]
+    }
+  ]
+}

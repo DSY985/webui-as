@@ -1,0 +1,11 @@
+{
+  "_comment": "Domain override for direct router params that point to https://eyeshenzhen.com/",
+  "siteName": "Amazing Shenzhen",
+  "siteRoot": "https://eyeshenzhen.com",
+  "homeLink": {
+    "en": "https://eyeshenzhen.com/"
+  },
+  "toolbar": {
+    "title": "Shenzhen"
+  }
+}
